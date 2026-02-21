@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muskan Malik | Web Developer</title>
+    <!-- Tailwind CSS for Styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { background-color: #f0f2f5; font-family: 'Inter', sans-serif; }
+        .bento-card {
+            background: white;
+            border-radius: 24px;
+            padding: 24px;
+            transition: all 0.3s ease-in-out;
+            border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .bento-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="p-6 md:p-16">
+
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-4">
+        
+        <!-- Profile & Name Card -->
+        <div class="bento-card md:col-span-2 md:row-span-1 flex-row items-center gap-6">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150&h=150" 
+                 alt="Muskan Malik" 
+                 class="w-24 h-24 md:w-32 md:h-32 rounded-full object-cover border-4 border-blue-100">
+            <div>
+                <h1 class="text-3xl md:text-4xl font-black text-slate-800">Muskan Malik</h1>
+                <p class="text-blue-600 font-semibold italic">Full Stack Developer</p>
+            </div>
+        </div>
+
+        <!-- About Me Card -->
+        <div class="bento-card md:col-span-2 md:row-span-2 bg-white">
+            <h3 class="text-xl font-bold mb-3 text-slate-800 flex items-center gap-2">
+                <i class="fas fa-user-astronaut text-blue-500"></i> About Me
+            </h3>
+            <p class="text-slate-600 leading-relaxed italic">
+                "Assalam-o-Alaikum! Main Muskan Malik hoon. Mujhe technology aur coding se ishq hai. 22 saal ke tajurba-e-zindagi aur programming skills ke sath, main mushkil problems ko asan digital solutions mein badalti hoon. Mera maqsad clean code likhna aur hamesha kuch naya seekhna hai."
+            </p>
+            <div class="mt-4 flex items-center gap-2 text-sm font-bold text-slate-500">
+                <span class="bg-blue-50 px-3 py-1 rounded-lg">22 Years Experience</span>
+                <span class="bg-purple-50 px-3 py-1 rounded-lg">Problem Solver</span>
+            </div>
+        </div>
+
+        <!-- Tech Stack Card -->
+        <div class="bento-card md:col-span-2">
+            <h3 class="text-lg font-bold mb-4 text-slate-800">Tech Stack & Tools</h3>
+            <div class="flex flex-wrap gap-2">
+                <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded-xl text-xs font-bold uppercase tracking-wider border border-orange-200">HTML / CSS</span>
+                <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-xl text-xs font-bold uppercase tracking-wider border border-yellow-200">JavaScript</span>
+                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-xl text-xs font-bold uppercase tracking-wider border border-blue-200">TypeScript</span>
+                <span class="bg-green-100 text-green-700 px-3 py-1 rounded-xl text-xs font-bold uppercase tracking-wider border border-green-200">Python</span>
+                <span class="bg-slate-800 text-white px-3 py-1 rounded-xl text-xs font-bold uppercase tracking-wider">Linux Bash</span>
+            </div>
+        </div>
+
+        <!-- Social Links Card -->
+        <div class="bento-card md:col-span-1 flex flex-row justify-around items-center">
+            <a href="https://github.com/" target="_blank" class="text-3xl text-slate-800 hover:text-black transition-colors"><i class="fab fa-github"></i></a>
+            <a href="https://x.com/MuskanMalik82" target="_blank" class="text-3xl text-blue-400 hover:text-blue-500 transition-colors"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/muskan-malik-4604732ba/" target="_blank" class="text-3xl text-blue-700 hover:text-blue-800 transition-colors"><i class="fab fa-linkedin"></i></a>
+        </div>
+
+        <!-- Contact/Email Card -->
+        <div class="bento-card md:col-span-1 bg-slate-900 text-white border-none items-center text-center">
+            <i class="fas fa-paper-plane mb-2 text-blue-400"></i>
+            <h3 class="font-bold text-sm uppercase">Let's Work</h3>
+            <a href="mailto:nadeemosama919@gmail.com" class="text-xs hover:underline mt-1 text-slate-300">nadeemosama919@gmail.com</a>
+        </div>
+
+        <!-- Bottom Status Card -->
+        <div class="bento-card md:col-span-4 flex-row items-center justify-between bg-gradient-to-r from-blue-50 to-purple-50">
+            <p class="text-slate-700 font-medium">Currently open for new web development projects.</p>
+            <div class="flex items-center gap-2">
+                <span class="relative flex h-3 w-3">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+                </span>
+                <span class="text-xs font-bold text-green-600 uppercase">Available Now</span>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="text-center mt-10 text-slate-400 text-sm italic">
+        Made with ❤️ by Muskan Malik
+    </footer>
+
+</body>
+</html>
